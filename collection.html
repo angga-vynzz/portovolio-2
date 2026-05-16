@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koleksi Lengkap - KICKZ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="combined.css">
+</head>
+<body class="min-h-screen">
+
+<nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b border-[#E2E8F0] py-4">
+  <div class="max-w-7xl mx-auto px-8 flex items-center justify-between">
+    <a href="index.html" class="font-heading text-2xl font-black text-[#0F172A] no-underline">
+      KICK<span class="text-[#3B82F6]">Z</span>
+    </a>
+    <a href="index.html" class="text-[#475569] hover:text-[#3B82F6] transition-colors">
+      <i class="fas fa-arrow-left mr-2"></i> Kembali ke Beranda
+    </a>
+  </div>
+</nav>
+
+<div class="max-w-7xl mx-auto px-8 py-12">
+  <h1 class="text-4xl font-bold mb-4 text-[#0F172A]">CUSTOM <span class="text-[#3B82F6]">COLLECTION</span></h1>
+  <p class="text-[#64748B] mb-8">Semua koleksi sepatu custom eksklusif kami</p>
+
+  <div class="flex gap-4 mb-8 flex-wrap">
+    <button class="filter-btn bg-[#3B82F6] text-white px-6 py-2 rounded-full font-semibold text-sm" data-filter="all">Semua</button>
+    <button class="filter-btn bg-transparent border border-[#CBD5E1] text-[#64748B] px-6 py-2 rounded-full font-semibold text-sm hover:border-[#3B82F6] hover:text-[#3B82F6]" data-filter="high-top">High-Top</button>
+    <button class="filter-btn bg-transparent border border-[#CBD5E1] text-[#64748B] px-6 py-2 rounded-full font-semibold text-sm hover:border-[#3B82F6] hover:text-[#3B82F6]" data-filter="low-top">Low-Top</button>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6" id="productGrid"></div>
+</div>
+
+<!-- Toast -->
+<div id="toast" class="toast-notification"></div>
+
+<script src="combined.js"></script>
+</body>
+</html>

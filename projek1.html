@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReLight - Dari Limbah Menjadi Berkah</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f2f7fb;
+        }
+
+        /* TOMBOL KEMBALI */
+        .back-to-index {
+            position: fixed;
+            top: 80px;
+            left: 20px;
+            z-index: 9999;
+            background: #1b7dd6;
+            color: #fff;
+            padding: 8px 18px;
+            border-radius: 25px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            text-decoration: none;
+            box-shadow: 0 4px 14px rgba(27,125,214,0.35);
+            transition: background 0.2s, transform 0.2s;
+        }
+        .back-to-index:hover {
+            background: #0d63b1;
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        /* NAVBAR */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 40px;
+            background: white;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 22px;
+            font-weight: 700;
+            color: #1b7dd6;
+            text-decoration: none;
+        }
+        .logo-img {
+            width: 45px;
+            height: 45px;
+        }
+        nav a {
+            margin-left: 25px;
+            font-weight: 500;
+            color: #333;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #1b7dd6;
+        }
+
+        /* HERO */
+        .hero {
+            height: 80vh;
+            background: url("https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=1200") center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            padding-left: 60px;
+            color: white;
+            position: relative;
+        }
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.35);
+        }
+        .hero-text {
+            position: relative;
+            z-index: 1;
+            max-width: 500px;
+        }
+        .hero-text h1 {
+            font-size: 3.2rem;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .hero-text span {
+            color: #5ec2ff;
+        }
+        .hero-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #1b7dd6;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .hero-btn:hover {
+            background: #0d63b1;
+        }
+
+        /* SECTION TEMPLATE */
+        .section-title {
+            text-align: center;
+            padding: 60px 20px 20px;
+        }
+        .section-title h2 {
+            color: #1b7dd6;
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        /* KOLABORASI CARD */
+        .collab-grid, .product-grid {
+            display: grid;
+            gap: 20px;
+            padding: 20px 40px 60px;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        }
+        .collab-card, .product-card {
+            background: white;
+            border-radius: 14px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            overflow: hidden;
+            padding-bottom: 20px;
+            transition: 0.3s;
+        }
+        .collab-card:hover, .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+        .collab-card img, .product-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .btn-small {
+            display: inline-block;
+            padding: 8px 18px;
+            background: #1b7dd6;
+            color: white;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        /* CONTACT */
+        .contact-box {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 40px;
+            background: white;
+            border-radius: 16px;
+            margin: 40px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            flex-wrap: wrap;
+        }
+        .contact-info h2 {
+            color: #1b7dd6;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            margin-bottom: 10px;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        /* ======================================== */
+        /* SECTION TIM — FOTO SEJAJAR BERTIGA */
+        /* ======================================== */
+        .team-section {
+            padding: 60px 40px;
+            background: #fff;
+        }
+        .team-heading {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .team-heading h2 {
+            color: #1b7dd6;
+            font-size: 2rem;
+            font-weight: 700;
+        }
+        .team-heading .divider {
+            width: 80px;
+            height: 4px;
+            background: #1b7dd6;
+            margin: 15px auto 0;
+            border-radius: 2px;
+        }
+
+        .team-grid-new {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 35px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .team-card-new {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+        .team-card-new:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(27,125,214,0.2);
+        }
+
+        .team-img-wrap {
+            width: 100%;
+            height: 320px;
+            overflow: hidden;
+        }
+        .team-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+        .team-card-new:hover .team-img-wrap img {
+            transform: scale(1.05);
+        }
+
+        .team-info {
+            padding: 25px 20px;
+        }
+        .team-info h3 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #0c2340;
+            margin-bottom: 5px;
+        }
+        .team-info .role-tag {
+            display: inline-block;
+            background: #e8f4fd;
+            color: #1b7dd6;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 4px 14px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+        }
+        .team-info p {
+            color: #666;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .team-social {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+        }
+        .team-social a {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: #f2f7fb;
+            color: #1b7dd6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+        .team-social a:hover {
+            background: #1b7dd6;
+            color: white;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0c2340;
+            color: #dce8f4;
+            padding: 40px 20px 10px;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+            padding-bottom: 20px;
+        }
+        footer h3, footer h4 {
+            color: #5ec2ff;
+        }
+        footer a {
+            color: #dce8f4;
+            text-decoration: none;
+        }
+        .footer-bottom {
+            border-top: 1px solid #345;
+            margin-top: 10px;
+            text-align: center;
+            padding-top: 10px;
+            font-size: 14px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .team-grid-new {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 600px) {
+            .team-grid-new {
+                grid-template-columns: 1fr;
+                max-width: 350px;
+                margin: 0 auto;
+            }
+            .hero {
+                padding-left: 30px;
+            }
+            .hero-text h1 {
+                font-size: 2.2rem;
+            }
+            .contact-box {
+                margin: 20px;
+                padding: 25px;
+            }
+            .back-to-index {
+                top: 75px;
+                left: 10px;
+                padding: 6px 14px;
+                font-size: 0.75rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- TOMBOL KEMBALI -->
+<a href="index.html" class="back-to-index" title="Kembali ke Portfolio">
+    <i class="bi bi-arrow-left"></i> Kembali
+</a>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <a href="#" class="nav-logo">
+        <img src="logo.png" alt="Logo" class="logo-img">
+        <span>ReLight</span>
+    </a>
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#kolaborasi">Kolaborasi</a>
+        <a href="#produk">Produk</a>
+        <a href="#kontak">Kontak</a>
+        <a href="#tim">Tim</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="beranda" class="hero">
+    <div class="hero-text">
+        <h1>Mengubah Limbah<br>Menjadi <span>Manfaat</span></h1>
+        <p>Kreativitas tanpa batas untuk masa depan yang lebih hijau.</p>
+        <a href="#kolaborasi" class="hero-btn">Lihat Selengkapnya</a>
+    </div>
+</section>
+
+<!-- KOLABORASI -->
+<section id="kolaborasi" class="section-title">
+    <h2>Kolaborasi Lintas Pelajaran</h2>
+
+    <div class="collab-grid">
+        <div class="collab-card">
+            <img src="sastra.jpg">
+            <h3>Bahasa Indonesia</h3>
+            <p>Membuat laporan dan presentasi yang baik.</p>
+            <a href="indonesia.html" class="btn-small">Selengkapnya</a>
+        </div>
+
+        <div class="collab-card">
+            <img src="buku.jpg">
+            <h3>Bahasa Inggris</h3>
+            <p>Mengembangkan kemampuan komunikasi global.</p>
+            <a href="inggris.html" class="btn-small">Selengkapnya</a>
+        </div>
+
+        <div class="collab-card">
+            <img src="mtk.jpg">
+            <h3>Matematika</h3>
+            <p>Perhitungan ukuran dan efisiensi material.</p>
+            <a href="matematika.html" class="btn-small">Selengkapnya</a>
+        </div>
+    </div>
+</section>
+
+<!-- PRODUK -->
+<section id="produk" class="section-title">
+    <h2>Karya Dalam Kelompok Kami</h2>
+
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="penjelasan.jpg">
+            <h3>Penjelasan Limbah</h3>
+            <p>Inisiatif daur ulang limbah.</p>
+            <a href="penjelasan.html" class="btn-small">Selengkapnya</a>
+        </div>
+
+        <div class="product-card">
+            <img src="lampu.jpg">
+            <h3>Lampu Sendok Plastik</h3>
+            <p>Cahaya indah dari bahan sederhana.</p>
+            <a href="lampu.html" class="btn-small">Selengkapnya</a>
+        </div>
+
+        <div class="product-card">
+            <img src="rak.jpg">
+            <h3>Rak Pensil Kardus</h3>
+            <p>Sederhana namun bermanfaat.</p>
+            <a href="rak.html" class="btn-small">Selengkapnya</a>
+        </div>
+
+        <div class="product-card">
+            <img src="hiasan.jpg">
+            <h3>Hiasan Kertas Bekas</h3>
+            <p>Menambah estetika ruangan.</p>
+            <a href="hiasan.html" class="btn-small">Selengkapnya</a>
+        </div>
+
+        <div class="product-card">
+            <img src="tas.jpg">
+            <h3>Tas Belanja Plastik</h3>
+            <p>Alternatif ramah lingkungan.</p>
+            <a href="tas.html" class="btn-small">Selengkapnya</a>
+        </div>
+
+        <div class="product-card">
+            <img src="kesimpulan.jpg">
+            <h3>Kesimpulan</h3>
+            <p>Dampak positif bagi bumi.</p>
+            <a href="kesimpulan.html" class="btn-small">Selengkapnya</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak" class="contact">
+    <div class="contact-box">
+
+        <div class="contact-info">
+            <h2>Hubungi Kami</h2>
+            <p><strong>Email:</strong> Relight67@email.com</p>
+            <p><strong>Telepon:</strong> +62 123 4567 8910</p>
+            <p><strong>Alamat:</strong> Semarang, Jawa Tengah</p>
+        </div>
+
+        <form class="contact-form">
+            <input type="text" placeholder="Nama Lengkap">
+            <input type="email" placeholder="Email">
+            <input type="text" placeholder="Subjek">
+            <textarea placeholder="Pesan"></textarea>
+        </form>
+
+    </div>
+</section>
+
+<!-- ======================== -->
+<!-- SECTION TIM — FOTO SEJAJAR BERTIGA -->
+<!-- ======================== -->
+<section id="tim" class="team-section">
+    <div class="team-heading">
+        <h2>Tim Kami</h2>
+        <div class="divider"></div>
+    </div>
+
+    <div class="team-grid-new">
+
+        <!-- ANGGOTA 1 -->
+        <div class="team-card-new">
+            <div class="team-img-wrap">
+                <img src="nopa.jpg" alt="Gabriel Nova I">
+            </div>
+            <div class="team-info">
+                <h3>Gabriel Nova I</h3>
+                <span class="role-tag">Developer & Desainer</span>
+                <p>Developer website dan desainer antarmuka yang memastikan tampilan ReLight modern dan mudah digunakan.</p>
+                <div class="team-social">
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-github"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ANGGOTA 2 -->
+        <div class="team-card-new">
+            <div class="team-img-wrap">
+                <img src="tiara.jpg" alt="Tiara Rizka A.M">
+            </div>
+            <div class="team-info">
+                <h3>Tiara Rizka A.M</h3>
+                <span class="role-tag">Ideator & Kreator</span>
+                <p>Perancang ide dan pembuatan lampu hias dari sendok plastik bekas yang unik dan estetik.</p>
+                <div class="team-social">
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-pinterest"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ANGGOTA 3 -->
+        <div class="team-card-new">
+            <div class="team-img-wrap">
+                <img src="Angga.png" alt="Angga">
+            </div>
+            <div class="team-info">
+                <h3>Angga</h3>
+                <span class="role-tag">Kontributor Materi</span>
+                <p>Kontributor dan penyusun materi projek yang memastikan seluruh konten informatif dan akurat.</p>
+                <div class="team-social">
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h3>ReLight</h3>
+            <p>Mengubah limbah menjadi karya seni yang bermakna untuk masa depan yang lebih berkelanjutan.</p>
+        </div>
+
+        <div class="footer-menu">
+            <h4>Menu</h4>
+            <ul>
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#kolaborasi">Kolaborasi</a></li>
+                <li><a href="#produk">Produk</a></li>
+                <li><a href="#tim">Tim</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h4>Kontak</h4>
+            <p>Email: Relight67@email.com</p>
+            <p>Telepon: +62 123 4567 8910</p>
+            <p>Semarang, Jawa Tengah</p>
+        </div>
+
+        <div class="footer-social">
+            <h4>Ikuti Kami</h4>
+            <a href="#">Instagram</a><br>
+            <a href="#">Facebook</a><br>
+            <a href="#">Twitter</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2025 Relight. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>

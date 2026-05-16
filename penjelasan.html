@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pencemaran Air, Udara, dan Tanah</title>
+  <style>
+    :root {
+      --primary: #1b7dd6;
+      --bg: #eef5fa;
+      --card: #ffffff;
+      --text: #333;
+      --shadow: rgba(0,0,0,0.12);
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* HEADER */
+    header {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 35px 15px;
+      box-shadow: 0 3px 8px var(--shadow);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: 1px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    /* CARD */
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 22px;
+      box-shadow: 0 4px 10px var(--shadow);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.18);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: var(--primary);
+      font-size: 1.4rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    ul {
+      margin: 10px 0 10px 20px;
+    }
+
+    /* TOMBOL BERANDA */
+    .btn-home {
+      display: inline-block;
+      margin: 25px 0;
+      background: var(--primary);
+      color: white;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .btn-home:hover {
+      background: #0f6ec2;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      background: var(--primary);
+      color: white;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 0.9rem;
+      border-radius: 8px 8px 0 0;
+      box-shadow: 0 -3px 8px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌍 Limbah Yang Berkah</h1>
+  </header>
+
+  <div class="container">
+
+    <!-- PENCEMARAN AIR -->
+    <div class="card">
+      <h2>🌊 Pencemaran Air</h2>
+      <p><b>Pengertian:</b> Masuknya zat berbahaya ke dalam air hingga kualitasnya menurun dan tidak layak digunakan.</p>
+      <p><b>Contoh:</b></p>
+      <ul>
+        <li>Limbah pabrik dibuang ke sungai</li>
+        <li>Sampah rumah tangga masuk ke kali</li>
+      </ul>
+      <p><b>Penyebab:</b> Limbah industri, sampah plastik, deterjen.</p>
+      <p><b>Dampak:</b> Air tidak layak minum, ikan mati, penyakit diare.</p>
+      <p><b>Upaya:</b> Pengolahan limbah, kurangi plastik, menjaga sungai.</p>
+    </div>
+
+    <!-- PENCEMARAN UDARA -->
+    <div class="card">
+      <h2>💨 Pencemaran Udara</h2>
+      <p><b>Pengertian:</b> Masuknya polutan ke udara yang membahayakan makhluk hidup.</p>
+      <p><b>Contoh:</b></p>
+      <ul>
+        <li>Asap kendaraan bermotor</li>
+        <li>Asap pabrik dan pembakaran sampah</li>
+      </ul>
+      <p><b>Penyebab:</b> Emisi kendaraan, industri, pembakaran hutan.</p>
+      <p><b>Dampak:</b> Sesak napas, pemanasan global, hujan asam.</p>
+      <p><b>Upaya:</b> Menanam pohon, menggunakan transportasi umum, energi bersih.</p>
+    </div>
+
+    <!-- PENCEMARAN TANAH -->
+    <div class="card">
+      <h2>🌱 Pencemaran Tanah</h2>
+      <p><b>Pengertian:</b> Masuknya bahan kimia atau sampah ke tanah sehingga kesuburan berkurang.</p>
+      <p><b>Contoh:</b></p>
+      <ul>
+        <li>Sampah plastik dan logam</li>
+        <li>Pestisida berlebihan</li>
+      </ul>
+      <p><b>Penyebab:</b> Limbah rumah tangga, bahan kimia pertanian.</p>
+      <p><b>Dampak:</b> Tanah tandus, tanaman tidak tumbuh, pencemaran air tanah.</p>
+    </div>
+
+    <!-- 3R SECTION -->
+    <div class="card">
+      <h2>♻️ Reduce</h2>
+      <p>Mengurangi penggunaan barang sekali pakai dan menghemat energi.</p>
+    </div>
+
+    <div class="card">
+      <h2>♻️ Reuse</h2>
+      <p>Memakai kembali barang yang masih layak seperti botol, tas kain, dan wadah makanan.</p>
+    </div>
+
+    <div class="card">
+      <h2>♻️ Recycle</h2>
+      <p>Mendaur ulang sampah menjadi produk baru untuk mengurangi pencemaran.</p>
+    </div>
+
+    <a href="projek1.html" class="btn-home">⬅ Kembali ke Beranda</a>
+
+  </div>
+
+  <footer>
+  <div style="max-width: 1000px; margin: auto; padding: 20px;">
+    <h3 style="margin: 0; font-size: 1.2rem;">🌿 Limbah Yang Berkah</h3>
+    <p style="margin: 8px 0 15px;">
+      Edukasi lingkungan untuk menciptakan generasi yang peduli bumi.
+    </p>
+
+    <div style="display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; margin-bottom: 15px;">
+      <a href="#top" style="color: white; text-decoration: none; font-weight: 600;">⬆ Kembali ke Atas</a>
+      <a href="index.html" style="color: white; text-decoration: none; font-weight: 600;">🏠 Beranda</a>
+      <a href="#" style="color: white; text-decoration: none; font-weight: 600;">📘 Materi Lain</a>
+    </div>
+
+    <p style="margin: 0; opacity: 0.9; font-size: 0.85rem;">
+      © 2025 • Limbah Yang Berkah — Bersama Selamatkan Lingkungan 🌍
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

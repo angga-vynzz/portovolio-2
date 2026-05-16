@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pembuatan Hiasan Dinding Dari Kertas Bekas</title>
+
+  <style>
+    :root{
+      --primary: #1b7dd6;
+      --primary-dark: #0b4d8f;
+      --bg: #f1f5fb;
+      --card: #ffffff;
+      --text: #222;
+      --shadow: rgba(0,0,0,0.12);
+    }
+
+    *{ box-sizing: border-box; }
+
+    body{
+      margin: 0;
+      font-family: "Poppins", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* HEADER */
+    header{
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #fff;
+      padding: 30px 0;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+    }
+
+    .header-inner{
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    header img{
+      width: 160px;
+      height: 160px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 3px solid rgba(255,255,255,0.4);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    header h1{
+      margin: 0;
+      font-size: 1.8rem;
+      font-weight: 600;
+    }
+
+    /* MAIN CONTAINER */
+    .container{
+      max-width: 1100px;
+      margin: 20px auto;
+      padding: 0 20px;
+      animation: fadeIn 0.6s ease;
+    }
+
+    /* CARD */
+    .card{
+      background: var(--card);
+      padding: 20px;
+      margin-bottom: 22px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px var(--shadow);
+      transition: 0.2s;
+    }
+
+    .card:hover{
+      transform: translateY(-3px);
+      box-shadow: 0 5px 18px var(--shadow);
+    }
+
+    .card h2{
+      margin-top: 0;
+      border-left: 6px solid var(--primary);
+      padding-left: 12px;
+      color: var(--primary);
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    ul{
+      padding-left: 20px;
+    }
+
+    /* TABLE */
+    .price-table{
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+    }
+
+    .price-table th,
+    .price-table td{
+      padding: 8px 6px;
+      border-bottom: 1px solid #eee;
+    }
+
+    th{
+      background: #eaf3ff;
+    }
+
+    .price-right{
+      text-align: right;
+      font-weight: 600;
+    }
+
+    /* TOMBOL */
+    .btn-back{
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 30px auto;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .btn-back:hover{
+      background: var(--primary-dark);
+    }
+
+    /* FOOTER */
+    footer{
+      margin-top: 40px;
+      background: var(--primary-dark);
+      color: #fff;
+      text-align: center;
+      padding: 18px;
+      font-size: 14px;
+      letter-spacing: 0.5px;
+    }
+
+    /* ANIMASI */
+    @keyframes fadeIn{
+      from {opacity: 0; transform: translateY(10px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    /* RESPONSIVE */
+    @media(max-width: 600px){
+      header img{
+        width: 130px;
+        height: 130px;
+      }
+      header h1{
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="header-inner">
+      <img src="hiasan.jpg" alt="Hiasan dinding dari kertas bekas">
+      <h1>Pembuatan Hiasan Dinding Dari Kertas Bekas</h1>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>Latar Belakang</h2>
+      <p>Kertas bekas sering dianggap tidak berguna dan hanya menjadi sampah. Namun dengan kreativitas, kertas bekas dapat diolah menjadi hiasan dinding yang indah, ramah lingkungan, dan memiliki nilai dekoratif tinggi.</p>
+    </div>
+
+    <div class="card">
+      <h2>Tujuan</h2>
+      <ul>
+        <li>Memanfaatkan limbah kertas menjadi produk berguna.</li>
+        <li>Mengurangi pencemaran lingkungan dari sampah kertas.</li>
+        <li>Meningkatkan kreativitas dalam membuat kerajinan tangan.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Alat & Bahan</h2>
+      <ul>
+        <li>Kertas bekas</li>
+        <li>Gunting</li>
+        <li>Lem kertas / lem tembak</li>
+        <li>Karton tebal</li>
+        <li>Penggaris & pensil</li>
+        <li>Hiasan tambahan (pita, manik-manik, dll)</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Langkah Kerja</h2>
+      <ul>
+        <li>Potong kertas bekas menjadi bentuk bunga, daun, atau pola lain.</li>
+        <li>Susun pola di atas karton sebagai dasar hiasan.</li>
+        <li>Rekatkan satu per satu menggunakan lem.</li>
+        <li>Tambahkan hiasan tambahan agar lebih menarik.</li>
+        <li>Keringkan dan hiasan siap dipasang di dinding.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Perkiraan Harga</h2>
+
+      <table class="price-table">
+        <tr>
+          <th>Uraian</th>
+          <th class="price-right">Biaya (Rp)</th>
+        </tr>
+        <tr><td>Kertas bekas</td><td class="price-right">0</td></tr>
+        <tr><td>Gunting</td><td class="price-right">0</td></tr>
+        <tr><td>Lem</td><td class="price-right">2.000</td></tr>
+        <tr><td>Karton tebal</td><td class="price-right">3.000</td></tr>
+        <tr><td>Hiasan tambahan</td><td class="price-right">10.000</td></tr>
+        <tr><th>Total Biaya</th><th class="price-right">15.000</th></tr>
+        <tr><td>Harga Jual</td><td class="price-right">30.000</td></tr>
+        <tr><th>Laba</th><th class="price-right">15.000</th></tr>
+      </table>
+
+      <p style="margin-top:10px;">Catatan: Biaya dapat disesuaikan sesuai kebutuhan produksi.</p>
+    </div>
+
+    <div style="text-align:center;">
+      <a href="projek1.html" class="btn-back">Kembali ke Beranda</a>
+    </div>
+
+  </div>
+
+  <footer>
+    &copy; 2025 | Proyek Kreativitas & Daur Ulang – Hiasan Dinding Kertas Bekas 🎨🌿
+  </footer>
+
+</body>
+</html>

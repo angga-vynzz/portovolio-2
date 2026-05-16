@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>Kategori - KICKZ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="combined.css">
+</head>
+<body class="min-h-screen">
+
+<nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b border-[#E2E8F0] py-4">
+  <div class="max-w-7xl mx-auto px-8 flex items-center justify-between">
+    <a href="index.html" class="font-heading text-2xl font-black text-[#0F172A] no-underline">
+      KICK<span class="text-[#3B82F6]">Z</span>
+    </a>
+    <a href="index.html" class="text-[#475569] hover:text-[#3B82F6] transition-colors">
+      <i class="fas fa-arrow-left mr-2"></i> Kembali ke Beranda
+    </a>
+  </div>
+</nav>
+
+<div class="max-w-7xl mx-auto px-8 py-12">
+  <div id="categoryHeader" class="mb-12"></div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6" id="categoryProducts"></div>
+
+  <div id="emptyState" class="text-center py-20 hidden">
+    <i class="fas fa-box-open text-6xl text-[#CBD5E1] mb-4"></i>
+    <h3 class="text-2xl font-bold text-[#64748B]">Belum ada produk di kategori ini</h3>
+    <p class="text-[#94A3B8] mt-2">Silakan cek kategori lainnya</p>
+    <a href="index.html" class="inline-block mt-6 bg-[#3B82F6] text-white px-8 py-3 rounded-full font-bold hover:bg-[#2563EB] transition-all">Kembali ke Beranda</a>
+  </div>
+</div>
+
+<!-- Toast -->
+<div id="toast" class="toast-notification"></div>
+
+<script src="combined.js"></script>
+</body>
+</html>

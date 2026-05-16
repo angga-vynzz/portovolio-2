@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Model Matematika (Non-Neon)</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+        body {
+            font-family: "Poppins", sans-serif;
+            margin: 0;
+            background: #f4f5f7;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .fade {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: 0.8s ease;
+        }
+        .show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: 60px auto;
+            display: flex;
+            gap: 30px;
+            padding: 25px;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            animation: fadeIn 0.6s ease-in-out;
+            transition: 0.3s;
+        }
+
+        .container:hover {
+            box-shadow: 0 6px 25px rgba(0,0,0,0.18);
+            transform: translateY(-4px);
+        }
+
+        /* Poster */
+        .poster {
+            width: 40%;
+        }
+
+        .poster img {
+            width: 100%;
+            border-radius: 12px;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        }
+
+        .poster img:hover {
+            transform: scale(1.03);
+        }
+
+        /* Content */
+        .content {
+            width: 60%;
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #2a6db0;
+            font-weight: 600;
+        }
+
+        h3 {
+            color: #2a6db0;
+            margin-bottom: 10px;
+        }
+
+        pre {
+            background: #f0f3f7;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 14px;
+            overflow-x: auto;
+            border-left: 4px solid #2a6db0;
+        }
+
+        /* Button */
+        .btn-small {
+            display: block;
+            width: fit-content;
+            margin: 50px auto;
+            padding: 12px 25px;
+            background: #2a6db0;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-small:hover {
+            background: #1f568a;
+            transform: translateY(-3px);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                text-align: center;
+            }
+            .poster, .content {
+                width: 100%;
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(40px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Footer */
+        footer {
+            background: #e5e9ef;
+            padding: 40px 20px;
+            margin-top: 60px;
+            color: #555;
+            border-top: 1px solid #cbd3dd;
+        }
+
+        footer h3 {
+            color: #2a6db0;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+<!-- TIARA -->
+<div class="container fade">
+    <div class="poster">
+        <img src="poster-tiara.jpg" alt="Poster Bundling Tiara" />
+    </div>
+    <div class="content">
+        <h2>Model Matematika — Tiara</h2>
+        <p><b>Misal:</b><br>
+            X = Harga Ecoprint Mug<br>
+            Y = Harga Tas Laptop Kain Perca<br>
+            Z = Harga Jam Dinding dari Kertas
+        </p>
+
+        <h3>Penyelesaian:</h3>
+        <pre>
+x + y + z = 95.000
+2x + 2y + z = 150.000
+3x + y + 3z = 165.000
+        </pre>
+
+        <h3>Eliminasi Persamaan (1) & (2)</h3>
+        <pre>
+x + y + z = 225.000
+x + y + z = 120.000
+--------------------
+x + y + z = 105.000
+        </pre>
+
+        <h3>Eliminasi Persamaan (2) & (3)</h3>
+        <pre>
+2x - y + 2z = 190.000
+        </pre>
+
+        <h3>Substitusi</h3>
+        <pre>
+z = 40.000
+y = 30.000
+x = 25.000
+        </pre>
+
+        <h3>Hasil Akhir:</h3>
+        <pre>
+X = 25.000
+Y = 30.000
+Z = 40.000
+        </pre>
+    </div>
+</div>
+
+<!-- NOVA -->
+<div class="container fade">
+    <div class="poster">
+        <img src="poster-nova.jpg" alt="Poster Bundling Nova" />
+    </div>
+    <div class="content">
+        <h2>Model Matematika — Nova</h2>
+        <p><b>Misal:</b><br>
+            X = Ecoprint<br>
+            Y = Lampu Hias<br>
+            Z = Jam Kertas
+        </p>
+
+        <h3>Penyelesaian:</h3>
+        <pre>
+3x + y + z  = 155.000
+2x + y + 2z = 170.000
+2x + 3y + 2z = 250.000
+        </pre>
+
+        <h3>Eliminasi Persamaan (1) & (2)</h3>
+        <pre>
+-x + z = 15.000
+        </pre>
+
+        <h3>Eliminasi Persamaan (2) & (3)</h3>
+        <pre>
+x + z = 65.000
+        </pre>
+
+        <h3>Eliminasi x</h3>
+        <pre>
+2z = 80.000
+z = 40.000
+        </pre>
+
+        <h3>Substitusi</h3>
+        <pre>
+x = 25.000
+y = 40.000
+        </pre>
+
+        <h3>Hasil Akhir:</h3>
+        <pre>
+X = 25.000
+Y = 40.000
+Z = 40.000
+        </pre>
+    </div>
+</div>
+
+<!-- ANGGA -->
+<div class="container fade">
+    <div class="poster">
+        <img src="poster-angga.jpg" alt="Poster Bundling Angga" />
+    </div>
+    <div class="content">
+        <h2>Model Matematika — Angga</h2>
+        <p><b>Misal:</b><br>
+            X = Ecoprint Mug<br>
+            Y = Tas Laptop Kain Perca<br>
+            Z = Jam Dinding Kertas
+        </p>
+
+        <h3>Penyelesaian:</h3>
+        <pre>
+x + y + z = 95.000
+2x + 2y + z = 150.000
+x + 2y + 2z = 165.000
+        </pre>
+
+        <h3>Eliminasi (1) x2 dan (2)</h3>
+        <pre>
+z = 40.000
+        </pre>
+
+        <h3>Eliminasi (1) dan (3)</h3>
+        <pre>
+x = 25.000
+        </pre>
+
+        <h3>Substitusi Persamaan (1)</h3>
+        <pre>
+y = 30.000
+        </pre>
+
+        <h3>Hasil Akhir:</h3>
+        <pre>
+X = 25.000
+Y = 30.000
+Z = 40.000
+        </pre>
+    </div>
+</div>
+
+<a href="projek1.html" class="btn-small">⬅ Kembali ke Halaman Utama</a>
+
+<footer>
+    <h3>ReLight Project</h3>
+    <p>Mengubah limbah menjadi karya penuh makna. Dibuat dengan kreativitas & inovasi.</p>
+    <div class="footer-bottom">© 2025 ReLight Team. All rights reserved.</div>
+</footer>
+
+<script>
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) entry.target.classList.add("show");
+        });
+    });
+
+    document.querySelectorAll(".fade").forEach(item => observer.observe(item));
+</script>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  line-height: normal;
+}
+
+:root {
+  /* Color */
+  --Available: #7eb942;
+  --Background: #f0f0f6;
+  --Black: #2b2b2b;
+  --Paragraph-Font: #767676;
+  --White: #fff;
+  --White-font: #fafafa;
+  --Yellow: #ffb400;
+}
